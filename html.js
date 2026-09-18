@@ -217,7 +217,7 @@ const __HTMLJS_IMPL = (() => {
         observationFunction();
     })
 
-    const stringNumbers = new Set(["flex", "flexGrow", "zIndex", "opacity"]);
+    const stringNumbers = new Set(["flex", "flexGrow", "zIndex", "opacity", "fontWeight"]);
 
     /**
      * @param {string} key 
